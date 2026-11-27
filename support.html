@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>サポート・FAQ — Family Wake</title>
+  <style>
+    :root {
+      --bg-top: #0B1636;
+      --bg-bottom: #13224D;
+      --surface: rgba(255, 255, 255, 0.08);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #F5F7FF;
+      --muted: #B8C4E0;
+      --accent: #FF7A3D;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;
+      color: var(--text);
+      background: linear-gradient(160deg, var(--bg-top), var(--bg-bottom));
+      min-height: 100vh;
+      line-height: 1.75;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    .back {
+      display: inline-block;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.85rem;
+    }
+    .lead {
+      color: var(--muted);
+      margin: 0 0 28px;
+    }
+    .faq-item, .contact {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+      color: #FFD1B8;
+    }
+    p {
+      margin: 0;
+      color: var(--muted);
+    }
+    a { color: var(--accent); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 36px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <a class="back" href="./index.html">&larr; Family Wake トップへ</a>
+    <h1>サポート・よくある質問</h1>
+    <p class="lead">Family Wake の使い方やトラブルシューティングをご案内します。</p>
+
+    <article class="faq-item">
+      <h2>Q. 家族を招待・参加するにはどうすればよいですか？</h2>
+      <p>保護者の方がアプリで「家族を作成」後、家族タブの「家族を招待」から招待リンクを共有してください。参加する方は iCloud にサインインした iPhone でリンクを開き、自分の名前と役割（保護者／子ども）を登録します。</p>
+    </article>
+
+    <article class="faq-item">
+      <h2>Q. アラームが鳴らない場合はどこを確認すればよいですか？</h2>
+      <p>iPhone の「設定」アプリから Family Wake の「アラーム」および「通知」の権限が許可されているか確認してください。また、家族タブ下部の「この端末でアラームを鳴らす」がオンになっているかもご確認ください。</p>
+    </article>
+
+    <article class="faq-item">
+      <h2>Q. 電波が悪い・機内モードでもアラームは鳴りますか？</h2>
+      <p>はい。オフライン環境でも自分の端末のアラーム鳴動・停止・「起きた！」報告・自分のアラーム編集はそのまま動作し、電波が回復すると自動的に家族へ同期されます。なお、遠隔停止や「今すぐ鳴らす」など他の家族との通信が必要な操作はオンライン時にご利用ください。</p>
+    </article>
+
+    <article class="faq-item">
+      <h2>Q. 3人目以降の課金（ファミリープラス）と購入復元について</h2>
+      <p>家族2人までは無料でご利用いただけます。3人目を追加する場合は「ファミリープラス（200円・買い切り）」をご購入ください。Apple のファミリー共有に対応しているため、家族のどなたか1人が購入すれば追加料金なしで全員ご利用いただけます。機種変更時などは購入画面の「購入を復元」から復元できます。</p>
+    </article>
+
+    <article class="faq-item">
+      <h2>Q. 日本の祝日自動スキップの注意点はありますか？</h2>
+      <p>直近7日以内の日本の祝日（振替休日・国民の休日を含む）を自動でスキップします。祝日を含む週のあとに最新スケジュールを反映するため、週に1回以上アプリを開いてご利用ください。</p>
+    </article>
+
+    <section class="contact">
+      <h2>お問い合わせ</h2>
+      <p>不具合のご報告やご質問は、以下のメールアドレスまでお送りください（ご利用の iOS バージョンと発生した状況を添えていただけるとスムーズです）。</p>
+      <p style="margin-top: 10px;">メール：<a href="mailto:YOUR_SUPPORT_EMAIL@example.com">YOUR_SUPPORT_EMAIL@example.com</a>（公開前にご自身のメールアドレスへ差し替えてください）</p>
+      <p style="margin-top: 10px;"><a href="./privacy.html">プライバシーポリシーはこちら</a></p>
+    </section>
+
+    <footer>
+      &copy; 2026 Family Wake
+    </footer>
+  </main>
+</body>
+</html>
