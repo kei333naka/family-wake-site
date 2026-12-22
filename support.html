@@ -81,7 +81,27 @@
 
     <article class="faq-item">
       <h2>Q. アラームが鳴らない場合はどこを確認すればよいですか？</h2>
-      <p>iPhone の「設定」アプリから Family Wake の「アラーム」および「通知」の権限が許可されているか確認してください。また、家族タブ下部の「この端末でアラームを鳴らす」がオンになっているかもご確認ください。</p>
+      <p>iPhone の「設定」アプリから Family Wake の「アラーム」および「通知」の権限が許可されているか確認してください。また、アプリ左上の歯車ボタン（設定）内にある「この端末でアラームを鳴らす」がオンになっているかもご確認ください。なお、iPhone や Apple Watch の電源が完全に切れている間・バッテリー切れ時は OS の仕様上アラームは鳴動しません。</p>
+    </article>
+
+    <article class="faq-item">
+      <h2>Q. アラーム音が途中で小さくなる・バイブのみ時にロック中に震えない場合は？</h2>
+      <p>iPhone の「設定 ＞ Face ID とパスコード ＞ 画面注視認識機能」がオンの場合、鳴動中に画面を見た瞬間に OS が自動で音量を下げる仕様があります。また、サウンド「バイブのみ」使用時のロック中の振動は、iPhone 本体の「設定 ＞ サウンドと触覚 ＞ 触覚」が有効になっている必要があります。</p>
+    </article>
+
+    <article class="faq-item">
+      <h2>Q. 「今すぐ鳴らす」や家族からの変更が遅れる・届かない場合は？</h2>
+      <p>相手端末が「低電力モード」や「App のバックグラウンド更新オフ」になっている場合、またはマルチタスク画面からアプリを上にスワイプして完全終了（タスクキル）している場合、iOS の仕様により遠隔コマンドの受信が遅延または停止します。定期アラームはアプリ終了状態でも鳴りますが、遠隔機能を使う場合はアプリを終了せずバックグラウンドに保ってください。</p>
+    </article>
+
+    <article class="faq-item">
+      <h2>Q. 集中モード（おやすみモード・睡眠モード）中の通知や Apple Watch の動作は？</h2>
+      <p>iPhone の定期アラーム自体は鳴動しますが、保護者向けの起床通知や Apple Watch の通知が集中モードで抑制されることがあります。必要に応じて iPhone の「設定 ＞ 集中モード」で Family Wake からの通知を許可してください。また、Apple Watch 単体では手首に装着しロック解除された状態で通知・振動が動作します。</p>
+    </article>
+
+    <article class="faq-item">
+      <h2>Q. 同じ時刻に複数のアラームを設定しても大丈夫ですか？</h2>
+      <p>同じ時刻に複数のアラームを重複して登録すると、片方の停止や表示が優先されて意図しない挙動に見えやすくなります。同時刻への重複設定は避けてご利用ください。</p>
     </article>
 
     <article class="faq-item">
@@ -102,7 +122,7 @@
     <section class="contact">
       <h2>お問い合わせ</h2>
       <p>不具合のご報告やご質問は、以下のメールアドレスまでお送りください（ご利用の iOS バージョンと発生した状況を添えていただけるとスムーズです）。</p>
-      <p style="margin-top: 10px;">メール：<a href="mailto:kotsupuri@gmail.com">kotsupuri@gmail.com</a>
+      <p style="margin-top: 10px;">メール：<a href="mailto:kotsupuri@gmail.com">kotsupuri@gmail.com</a></p>
       <p style="margin-top: 10px;"><a href="./privacy.html">プライバシーポリシーはこちら</a></p>
     </section>
 
@@ -110,8 +130,5 @@
       &copy; 2026 Family Wake
     </footer>
   </main>
-<!-- GoatCounter アクセス解析（Cookieなし） -->
-<script>window.goatcounter = {path: function(p) { return location.host + p }}</script>
-<script data-goatcounter="https://kotsukotsu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
